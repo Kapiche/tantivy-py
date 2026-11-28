@@ -87,6 +87,7 @@ jobs:
             static.rust-lang.org:443
             objects.githubusercontent.com:443
             release-assets.githubusercontent.com:443
+            0.pool.ntp.org:123
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
