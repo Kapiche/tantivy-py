@@ -208,6 +208,7 @@ jobs:
             releases.astral.sh:443
             static.crates.io:443
             static.rust-lang.org:443
+            0.pool.ntp.org:123
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -279,6 +280,8 @@ jobs:
             raw.githubusercontent.com:443
             release-assets.githubusercontent.com:443
             releases.astral.sh:443
+            0.pool.ntp.org:123
+            valid.apple.com:443
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
