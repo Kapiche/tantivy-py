@@ -62,7 +62,7 @@ jobs:
         with:
           python-version: ${{ env.ABI3_PYTHON }}
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # Off in a publishing workflow: a cache a PR run writes must never feed a release.
           enable-cache: false
@@ -157,7 +157,7 @@ jobs:
           python-version: ${{ env.ABI3_PYTHON }}
           architecture: x64
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # Off in a publishing workflow: a cache a PR run writes must never feed a release.
           enable-cache: false
@@ -217,7 +217,7 @@ jobs:
         with:
           python-version: ${{ env.ABI3_PYTHON }}
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # Off in a publishing workflow: a cache a PR run writes must never feed a release.
           enable-cache: false
@@ -291,7 +291,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # Off in a publishing workflow: a cache a PR run writes must never feed a release.
           enable-cache: false
