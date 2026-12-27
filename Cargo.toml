@@ -19,7 +19,7 @@ chrono = "0.4.45"
 tantivy = { version = "0.27.0", features = ["zstd-compression"] }
 tantivy-tokenizers = { git = "https://github.com/Kapiche/tantivy-tokenizers", tag = "v0.27.0" }
 tantivy-common = "0.27"
-itertools = "0.15.0"
+itertools = "0.16.0"
 futures = "0.3.32"
 pythonize = "0.29.0"
 serde = "1.0"
